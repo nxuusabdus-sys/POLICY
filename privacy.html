@@ -1,50 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Address Tracker for Trust Wallet</title>
+  <style>
+    :root {
+      --bg: #0a0e17;
+      --card: #111827;
+      --border: #1f2a3f;
+      --text: #e8edf5;
+      --muted: #6b7a99;
+      --accent: #3375BB;
+      --accent2: #00C4A0;
+      --radius: 12px;
+    }
 
-Address Tracker for Trust Wallet — Privacy Policy
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-Last updated: November 30, 2026
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
 
-Address Tracker for Trust Wallet is a browser extension that displays publicly available Ethereum blockchain data. This policy explains how the extension handles information.
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-No personal data collected
-No analytics or tracking
-No wallet access
-Stored only on your device
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
 
-Data Collection
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-Address Tracker for Trust Wallet does not collect, store, or transmit any personal data to any server. The extension does not use analytics, cookies, tracking pixels, or telemetry of any kind.
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+    }
 
-Local Storage
+    .shield {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+    }
 
-The only data saved by the extension is the Ethereum address you choose to track and your language preference. Both are stored locally in your browser using localStorage and never leave your device.
+    .hero {
+      padding: 56px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
 
-External Requests
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #3375BB, #00C4A0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
 
-The extension makes requests to the following third-party services solely to display blockchain and pricing data:
+    .hero .date {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
 
-Public Ethereum RPC endpoints — Cloudflare, PublicNode, LlamaRPC — to read wallet balances from the blockchain.
-CoinGecko public API — to retrieve current ETH/USD pricing and 7-day price history.
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
 
-No personal information is included in these requests. The only value sent is the Ethereum address the user manually enters, which is already public on the blockchain.
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #00C4A015;
+      border: 1px solid #00C4A030;
+      color: var(--accent2);
+    }
 
-Wallet Access
+    .badge::before {
+      content: "✓";
+      font-size: 11px;
+    }
 
-Address Tracker for Trust Wallet does not connect to, interact with, or access any wallet software — including Trust Wallet, MetaMask, Phantom, or any other browser extension. It cannot initiate transactions, read private keys, or access seed phrases.
+    .content { margin-bottom: 80px; }
 
-Data Sharing
+    .section {
+      margin-bottom: 36px;
+      padding: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
 
-Address Tracker for Trust Wallet does not share any data with third parties. There is no server-side component and no user accounts.
+    .section h2 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-Disclaimer
+    .section h2 .icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #3375BB22, #00C4A022);
+      border: 1px solid #3375BB33;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
 
-This extension is an independent, community-built tool. It is not affiliated with, endorsed by, or associated with Trust Wallet, Binance, the Ethereum Foundation, or any other organization. All product names and trademarks are the property of their respective owners.
+    .section p {
+      color: #b0bcd4;
+      font-size: 15px;
+      line-height: 1.75;
+    }
 
-Changes
+    .section ul {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
 
-Any updates to this policy will be reflected on this page with a revised date.
+    .section ul li {
+      color: #b0bcd4;
+      font-size: 15px;
+      padding-left: 20px;
+      position: relative;
+    }
 
-Contact
+    .section ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent2);
+      font-size: 13px;
+    }
 
-If you have questions about this policy, contact: nxuusabdus@gmail.com
+    .disclaimer {
+      border-color: #3375BB33;
+      background: #3375BB08;
+    }
 
-© 2026 Address Tracker for Trust Wallet. Displays public blockchain data only. Not affiliated with Trust Wallet or the Ethereum Foundation.
+    .disclaimer h2 { color: #7aaee8; }
+
+    code {
+      font-family: "SF Mono", ui-monospace, Menlo, monospace;
+      font-size: 13px;
+      background: #1a2235;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      color: var(--accent2);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent2); }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 22px; }
+      .section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="#" class="brand">
+        <svg class="shield" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gL" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3DFFC0"/>
+              <stop offset="100%" stop-color="#1A44C9"/>
+            </linearGradient>
+            <linearGradient id="gR" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#5BFFCA"/>
+              <stop offset="100%" stop-color="#2D9EE0"/>
+            </linearGradient>
+          </defs>
+          <path d="M50 2 L8 22 L8 58 C8 80 26 98 50 105 L50 2Z" fill="url(#gL)"/>
+          <path d="M50 2 L92 22 L92 58 C92 80 74 98 50 105 L50 2Z" fill="url(#gR)"/>
+        </svg>
+        Address Tracker for Trust Wallet
+      </a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: November 30, 2026</p>
+      <div class="badges">
+        <span class="badge">No personal data collected</span>
+        <span class="badge">No analytics or tracking</span>
+        <span class="badge">No wallet access</span>
+        <span class="badge">Stored only on your device</span>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="section">
+        <h2><span class="icon">🚫</span> Data Collection</h2>
+        <p>Address Tracker for Trust Wallet does not collect, store, or transmit any personal data to any server. The extension does not use analytics, cookies, tracking pixels, or telemetry of any kind.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">💾</span> Local Storage</h2>
+        <p>The only data saved by the extension is the Ethereum address you choose to track and your language preference. Both are stored locally in your browser using <code>localStorage</code> and never leave your device.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">🌐</span> External Requests</h2>
+        <p>The extension makes requests to the following third-party services solely to display blockchain and pricing data:</p>
+        <ul>
+          <li><strong>Public Ethereum RPC endpoints</strong> — Cloudflare, PublicNode, LlamaRPC — to read wallet balances from the blockchain via <code>eth_getBalance</code>.</li>
+          <li><strong>CoinGecko public API</strong> — to retrieve current ETH/USD pricing and 7-day price history.</li>
+        </ul>
+        <p style="margin-top:12px;">No personal information is included in these requests. The only value sent is the Ethereum address the user manually enters, which is already public on the blockchain.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">🔒</span> Wallet Access</h2>
+        <p>Address Tracker for Trust Wallet does not connect to, interact with, or access any wallet software — including Trust Wallet, MetaMask, Phantom, or any other browser extension. It cannot initiate transactions, read private keys, or access seed phrases.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">🤝</span> Data Sharing</h2>
+        <p>Address Tracker for Trust Wallet does not share any data with third parties. There is no server-side component and no user accounts.</p>
+      </div>
+
+      <div class="section disclaimer">
+        <h2><span class="icon">⚠️</span> Disclaimer</h2>
+        <p>This extension is an independent, community-built tool. It is not affiliated with, endorsed by, or associated with Trust Wallet, Binance, the Ethereum Foundation, or any other organization. All product names and trademarks are the property of their respective owners.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">🔄</span> Changes</h2>
+        <p>Any updates to this policy will be reflected on this page with a revised date.</p>
+      </div>
+
+      <div class="section">
+        <h2><span class="icon">✉️</span> Contact</h2>
+        <p>If you have questions about this policy, contact: <a href="mailto:nxuusabdus@gmail.com">nxuusabdus@gmail.com</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Address Tracker for Trust Wallet. Displays public blockchain data only.</p>
+      <p>Not affiliated with Trust Wallet or the Ethereum Foundation.</p>
+      <p style="margin-top:8px;"><a href="mailto:nxuusabdus@gmail.com">nxuusabdus@gmail.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
